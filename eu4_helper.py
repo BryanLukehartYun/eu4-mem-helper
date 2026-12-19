@@ -19,7 +19,7 @@ import time
 
 CHUNK = 16 * 1024 * 1024  # bytes read per pread; multiple of 4096 and of 4
 MAX_FINAL = 5  # narrowing stops automatically at <= this many candidates
-WRITE_ALL_CAP = 25  # 'w' (write to everything left) allowed up to this many
+WRITE_ALL_CAP = 50  # 'w' (write to everything left) allowed up to this many
 
 MAPS_RE = re.compile(
     r"^([0-9a-fA-F]+)-([0-9a-fA-F]+)\s+(\S+)\s+\S+\s+\S+\s+\S+\s*(.*)$"
@@ -31,7 +31,7 @@ FEATURES = {
         "name": "Imperial Authority",
         "label": "IA",
         "scale": 1000,
-        "tol": 500,
+        "tol": 10,
         "integer_only": False,
         "write": 100000,
         "keep_alive": True,

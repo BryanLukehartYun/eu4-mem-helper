@@ -74,7 +74,7 @@ such as the game rejecting the value, resetting it, or crashing.
 - **Candidates vanish while narrowing:** you probably gave the wrong direction
   or value. Type `q` and start the option again.
 - **Many candidates that never reduce (`w` option):** these are likely mirrored
-  copies of the same value. `w` writes to all of them once 25 or fewer remain.
+  copies of the same value. `w` writes to all of them once 50 or fewer remain.
 - **Scan is slow:** values near 0 to 1 match a lot of memory. Use a displayed
   value further from zero if you can.
 - **"EU4 process not found":** the game must be running as a process named `eu4`.
