@@ -43,7 +43,15 @@ Recorded 2026-12-19. Ironman results are in their own section below.
 - Both were done within about two months of game time.
 - Monarch power was not tested on Ironman.
 
+## Persistence and achievements
+
+- Written ducats and IA values persisted across ticks, and the in-game
+  achievement indicator still showed valid. This was only observed for a short
+  stretch (about two months of game time), because the Ironman run ended when
+  Bohemia, a rival, left the Empire.
+
 ## Still to test
 
-- Persistence of written values across more ticks for ducats and Monarch power.
+- Persistence of written values over a longer campaign (years, not months).
 - Whether the achievement indicator stays valid later in the campaign.
+- Monarch power on Ironman.
