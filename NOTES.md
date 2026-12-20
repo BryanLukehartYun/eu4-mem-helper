@@ -54,3 +54,11 @@ Prefer exact-value steps until you are at 1 to 5 candidates, and use `w` last.
   value persists.
 - On Ironman, record: scan time, match count, steps, whether the game rejects
   the value, resets it or crashes, and whether it survives a tick.
+
+## TODO
+
+- Stop auto-writing at 2 to 5 candidates. In `narrow()`, show the candidates
+  and ask for Enter to write, or a value or `+`/`-`/`=` to narrow more. Only
+  auto-write at exactly 1 candidate. Reason: in the Aq Qoyunlu ducat run, the
+  per-step change (about 0.35) was smaller than the ducat `tol` of 500, so
+  stale copies stayed in and 5 candidates were written to without a prompt.
