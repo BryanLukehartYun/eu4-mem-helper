@@ -46,7 +46,7 @@ Test this on a non-Ironman save to make sure, than repeat on an Ironman save
 4. Pass an HRE reform, then press Enter to re-write without re-scanning.
    Enter `q` to return to the menu.
 
-### 3. Monarch power (option 3)
+### 3. Monarch power (option 3) - Very slow, do not recommend at all
 
 1. Enter the exact points shown for ADM, DIP or MIL (for example `450`).
 2. Spend or gain points, then enter the new value, `+` or `-`. Repeat until 1 to
@@ -141,4 +141,4 @@ The following below are what I've found and with the exception of the first one,
 
 ## AI Disclosure
 
-I did use AI for this, more specifically Claude Sonnet to help with coding as needed. I had already knew how Gameconqueror with scanmem worked, and still had hard time finding it each time basically. This was my way of doing it, with variables and constraints already marked and known (See Fun Optimization Exercise).
+I did use AI for this, more specifically Claude Sonnet to help with coding as needed. I had already knew how Gameconqueror with scanmem worked, and still had hard time finding it each time basically. This was my way of doing it, with variables and constraints already marked and known (See Fun Optimization Exercise). The use of engineering optimization especially Numerical Optimization (Design Optimization used in mechancial and aerospace) was used in its most basic form to constrain the function as needed.
