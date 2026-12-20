@@ -1,6 +1,6 @@
 # Test results
 
-Recorded 2026-12-19. Ironman has not been tested yet.
+Recorded 2026-12-19. Ironman results are in their own section below.
 
 ## Ducats (option 2)
 
@@ -28,7 +28,22 @@ Recorded 2026-12-19. Ironman has not been tested yet.
   the value survives a tick. A second exact-value step before `w` should leave
   far fewer candidates and is the safer approach.
 
+## Ironman (Austria, new save)
+
+- **IA:** initial scan 412 matches in 1.76s. One exact-value step (20.21 to
+  20.42 after a month tick) isolated 1 candidate (raw 20428). Wrote 100000,
+  read back 100000, and re-wrote it 9 more times without trouble.
+- **Ducats:** initial scan 6141 matches in 7.26s (59.81 displayed). One
+  exact-value step (63.80) isolated 1 candidate (raw 63800). Wrote 50000, read
+  back 50000.000, and it worked in game.
+- **Achievements:** the in-game trophy indicator in the upper right (the
+  documented way to check) still showed achievements as valid after the
+  writes. This was checked "so far" only, shortly after the writes. It does not
+  show what happens later in the campaign.
+- Both were done within about two months of game time.
+- Monarch power was not tested on Ironman.
+
 ## Still to test
 
-- Ironman save for all three options.
-- Persistence of written values across ticks for ducats and Monarch power.
+- Persistence of written values across more ticks for ducats and Monarch power.
+- Whether the achievement indicator stays valid later in the campaign.
